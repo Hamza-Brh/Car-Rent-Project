@@ -1,0 +1,18 @@
+{
+  "name": "exam",
+  "private": true,
+  "version": "0.0.0",
+  "type": "commonjs",
+  "author": "Hamza brh",
+  "scripts": {
+    "start": "nodemon index.js",
+    "seed": "node database-mysql/seeders.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.1",
+    "nodemon": "^3.1.0",
+    "sequelize": "^6.37.7"
+  }
+}
